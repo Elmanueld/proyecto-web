@@ -8,6 +8,5 @@
 - [x] Base de datos importada en InfinityFree; Inicio muestra los conteos esperados.
 - [x] Proyecto publicado en `https://elmanuel.kesug.com/`.
 - [x] Código publicado en `https://github.com/Elmanueld/proyecto-web`.
-- [x] Captura de Inicio recibida y utilizada en el informe preliminar.
-- [ ] Captura del panel InfinityFree, ocultando credenciales.
-- [ ] Generar PDF final de 2-3 páginas con ambas evidencias.
+- [x] Captura de Inicio y captura del panel de hosting incluidas en el PDF.
+- [x] Informe PDF de tres páginas con arquitectura, publicación y evidencias.
