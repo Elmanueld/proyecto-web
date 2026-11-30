@@ -2,14 +2,12 @@
 
 - [x] Estructura PHP orientada a objetos.
 - [x] Conexión PDO con consultas preparadas.
-- [x] CRUD de tiendas y títulos.
+- [x] CRUD de tiendas y títulos; operaciones confirmadas por el estudiante.
 - [x] Selector de editoriales y validaciones.
 - [x] Dashboard y navegación Bootstrap.
-- [x] Base de datos del curso incluida.
-- [x] Configuración local protegida de Git.
-- [ ] Importar la base en phpMyAdmin de InfinityFree.
-- [ ] Crear `config/database.local.php` en el servidor con la contraseña local de MySQL.
-- [ ] Subir los archivos del proyecto a `htdocs`.
-- [ ] Probar creación, edición y eliminación en el sitio público.
-- [ ] Subir el proyecto a GitHub.
-- [ ] Tomar capturas del panel y del sitio para el PDF final.
+- [x] Base de datos importada en InfinityFree; Inicio muestra los conteos esperados.
+- [x] Proyecto publicado en `https://elmanuel.kesug.com/`.
+- [x] Código publicado en `https://github.com/Elmanueld/proyecto-web`.
+- [x] Captura de Inicio recibida y utilizada en el informe preliminar.
+- [ ] Captura del panel InfinityFree, ocultando credenciales.
+- [ ] Generar PDF final de 2-3 páginas con ambas evidencias.
