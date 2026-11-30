@@ -3,3 +3,6 @@
 config/database.local.php
 .DS_Store
 Thumbs.db
+
+/output/
+/tmp/
